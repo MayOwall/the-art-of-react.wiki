@@ -1,4 +1,3 @@
----
 ## Prologue
 
 
@@ -6,7 +5,6 @@
 
 <br/>
 
----
 ## Contents
 
 - [2. JSX](https://github.com/MayOwall/the-art-of-react/wiki/2.-JSX)
