@@ -6,3 +6,4 @@
 ## Contents
 
 - [2. JSX](https://github.com/MayOwall/the-art-of-react/wiki/2.-JSX)
+- [3. 컴포넌트](https://github.com/MayOwall/the-art-of-react/wiki/3.-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8)
