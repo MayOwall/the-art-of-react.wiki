@@ -12,3 +12,4 @@
 - [6. 컴포넌트 반복](https://github.com/MayOwall/the-art-of-react/wiki/6.-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B0%98%EB%B3%B5)
 - [7. 컴포넌트의 라이프사이클 메서드](https://github.com/MayOwall/the-art-of-react/wiki/7.-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%9D%98-%EB%9D%BC%EC%9D%B4%ED%94%84%EC%82%AC%EC%9D%B4%ED%81%B4-%EB%A9%94%EC%84%9C%EB%93%9C)
 - [8. Hooks](https://github.com/MayOwall/the-art-of-react/wiki/8.-Hooks)
+- [9. 컴포넌트 스타일링](https://github.com/MayOwall/the-art-of-react/wiki/9.-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81)
